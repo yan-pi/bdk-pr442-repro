@@ -1,0 +1,11 @@
+[package]
+name = "pr442-repro"
+version = "0.0.1"
+edition = "2021"
+
+[dependencies]
+# Local path dep: picks up whatever branch bdk_wallet is checked out at.
+# For testing PR #442, that's `fix/truc-utxo-filter`.
+bdk_wallet = { path = "../../bdk_wallet" }
+bdk_bitcoind_rpc = "0.22"
+anyhow = "1"
